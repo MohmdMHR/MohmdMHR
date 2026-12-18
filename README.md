@@ -1,11 +1,11 @@
 # Mohamed Mahir
 
-Front-End Tech Lead / Senior Full-Stack Engineer in Dubai. Vue, Nuxt, React, TypeScript, NestJS, Laravel.
-Currently leading the front-end platform for multi-tenant white-label online gaming brands at
-[Cactus Gaming](https://cactusgaming.net/en/).
+Senior Full Stack Engineer and Front-End Tech Lead in Dubai. React, Vue, Nuxt, TypeScript, Node.js (NestJS), Laravel.
+Currently leading the front end at [Cactus Gaming](https://cactusgaming.net/en/), a B2B iGaming platform provider
+and white-label technology supplier.
 
-Before that: enterprise e-commerce for Carrefour France and Kamera Express (checkout re-engineering,
-Vue 3 and TypeScript migration, Core Web Vitals), full-stack work at Atos (NestJS, React, Vue/Nuxt
+Before that: e-commerce for Carrefour France and Kamera Express (checkout rebuild, Vue 3 and TypeScript
+migration, Core Web Vitals), full-stack work at Atos (React, NestJS and PostgreSQL; Vue, Nuxt and
 micro-frontends), and telecom and fleet-tracking platforms in Morocco. Building for the web since 2018.
 
 Most of my work is client code, so it stays private. These notes cover real problems from it and how they were solved.
@@ -21,7 +21,7 @@ Most of my work is client code, so it stays private. These notes cover real prob
 - [Right-to-left and left-to-right from one component](https://github.com/MohmdMHR/Portfolio/blob/main/docs/engineering-notes.md#right-to-left-and-left-to-right-from-one-component):
   one component for both directions, with CSS logical properties and isolated bidirectional text
 - [A coupon can only be redeemed once](https://github.com/MohmdMHR/Portfolio/blob/main/docs/engineering-notes.md#a-coupon-can-only-be-redeemed-once):
-  rate limiting so a retried point-of-sale request cannot redeem a coupon twice
+  a transaction, a row lock and a unique constraint, so two requests cannot redeem the same coupon
 - [Working with Claude Code](https://github.com/MohmdMHR/Portfolio/blob/main/docs/engineering-notes.md#working-with-claude-code):
   what the type-check, lint, Vitest and Playwright gates catch before human review, and what still gets rejected by hand
 
